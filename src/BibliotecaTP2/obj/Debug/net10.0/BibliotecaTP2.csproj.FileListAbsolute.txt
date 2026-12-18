@@ -1,0 +1,16 @@
+C:\Users\Igor\Desktop\biblioteca-universitaria-tp2\src\BibliotecaTP2\bin\Debug\net10.0\BibliotecaTP2.exe
+C:\Users\Igor\Desktop\biblioteca-universitaria-tp2\src\BibliotecaTP2\bin\Debug\net10.0\BibliotecaTP2.deps.json
+C:\Users\Igor\Desktop\biblioteca-universitaria-tp2\src\BibliotecaTP2\bin\Debug\net10.0\BibliotecaTP2.runtimeconfig.json
+C:\Users\Igor\Desktop\biblioteca-universitaria-tp2\src\BibliotecaTP2\bin\Debug\net10.0\BibliotecaTP2.runtimeconfig.dev.json
+C:\Users\Igor\Desktop\biblioteca-universitaria-tp2\src\BibliotecaTP2\bin\Debug\net10.0\BibliotecaTP2.dll
+C:\Users\Igor\Desktop\biblioteca-universitaria-tp2\src\BibliotecaTP2\bin\Debug\net10.0\BibliotecaTP2.pdb
+C:\Users\Igor\Desktop\biblioteca-universitaria-tp2\src\BibliotecaTP2\obj\Debug\net10.0\BibliotecaTP2.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Igor\Desktop\biblioteca-universitaria-tp2\src\BibliotecaTP2\obj\Debug\net10.0\BibliotecaTP2.AssemblyInfoInputs.cache
+C:\Users\Igor\Desktop\biblioteca-universitaria-tp2\src\BibliotecaTP2\obj\Debug\net10.0\BibliotecaTP2.AssemblyInfo.cs
+C:\Users\Igor\Desktop\biblioteca-universitaria-tp2\src\BibliotecaTP2\obj\Debug\net10.0\BibliotecaTP2.csproj.CoreCompileInputs.cache
+C:\Users\Igor\Desktop\biblioteca-universitaria-tp2\src\BibliotecaTP2\obj\Debug\net10.0\BibliotecaTP2.dll
+C:\Users\Igor\Desktop\biblioteca-universitaria-tp2\src\BibliotecaTP2\obj\Debug\net10.0\refint\BibliotecaTP2.dll
+C:\Users\Igor\Desktop\biblioteca-universitaria-tp2\src\BibliotecaTP2\obj\Debug\net10.0\BibliotecaTP2.pdb
+C:\Users\Igor\Desktop\biblioteca-universitaria-tp2\src\BibliotecaTP2\obj\Debug\net10.0\BibliotecaTP2.genruntimeconfig.cache
+C:\Users\Igor\Desktop\biblioteca-universitaria-tp2\src\BibliotecaTP2\obj\Debug\net10.0\ref\BibliotecaTP2.dll
+C:\Users\Igor\Desktop\biblioteca-universitaria-tp2\src\BibliotecaTP2\obj\Debug\net10.0\Bibliote.2C1CD90D.Up2Date
